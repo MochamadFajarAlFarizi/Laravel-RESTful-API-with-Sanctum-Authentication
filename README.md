@@ -81,7 +81,7 @@ php artisan migrate</code></pre>
 3. Apply the token in the **Authorization** tab to access protected routes.
 
 <p align="center">
-  <img src="https://assets.postman.com/postman-docs/bearer-token-auth.png" width="500" alt="Postman Bearer Token Preview">
+  <img src="https://url-shortener.me/9LCX" width="500" alt="Postman Bearer Token Preview">
 </p>
 
 <p align="right">(<a href="#top">back to top</a>)</p>
